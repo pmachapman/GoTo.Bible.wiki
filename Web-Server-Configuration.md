@@ -14,4 +14,6 @@ Add Provider API keys:
 
 Add the caching database connection string:
 
-`dotnet user-secrets set "ConnectionStrings:SqlCaching" "your-connection-string"`
+`dotnet user-secrets set "Cache:Type" "server-type"` This may be `mysql` or `mssql` or `memory`.
+
+`dotnet user-secrets set "Cache:ConnectionString" "your-connection-string"` Not required for in-memory caching.
