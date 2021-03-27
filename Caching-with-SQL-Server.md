@@ -1,4 +1,4 @@
-The GoTo.Bible application supports caching of provider API calls using Microsoft SQL Server, (MySQL)[./Caching-with-MySQL], or In-Memory Caching.
+The GoTo.Bible application supports caching of provider API calls using Microsoft SQL Server, [MySQL](./Caching-with-MySQL), or In-Memory Caching.
 
 ## Table Structure
 ```sql
