@@ -14,4 +14,8 @@ Add the caching database connection string:
 
 `dotnet user-secrets set "Providers:Cache:DatabaseProvider" "server-type"` This may be `mysql` or `mssql` or `memory`.
 
-`dotnet user-secrets set "ConnectionStrings:Cache" "your-connection-string"` Not required for in-memory caching.
+`dotnet user-secrets set "Providers:Cache:SchemaName" "dbo"` Do not specify if using MySQL.
+
+`dotnet user-secrets set "Providers:Cache:TableName" "GoToBible"` This table name is suggested.
+
+`dotnet user-secrets set "Providers:Cache:ConnectionString" "your-connection-string"` Not required for in-memory caching.
