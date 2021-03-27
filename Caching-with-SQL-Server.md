@@ -12,7 +12,12 @@ CREATE TABLE [dbo].[GoToBible](
 ) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
 GO
 ```
-## Example Connection String
-The following connection string can be using with SQL LocalDB, assuming you have already created a database called GoToBible:
+## User Secret Configuration
+The following configuration can be using with SQL LocalDB, assuming you have already created a database called GoToBible:
 
-`Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=GoToBible;Integrated Security=True;`
+```
+dotnet user-secrets set "Providers:Cache:DatabaseProvider" "mssql"
+dotnet user-secrets set "Providers:Cache:SchemaName" "dbo"
+dotnet user-secrets set "Providers:Cache:TableName" "GoToBible"
+dotnet user-secrets set "Providers:Cache:ConnectionString" "Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=GoToBible;Integrated Security=True;"
+```
