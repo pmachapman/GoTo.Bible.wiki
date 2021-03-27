@@ -17,7 +17,7 @@ The following configuration can be using with SQL LocalDB, assuming you have alr
 
 ```
 dotnet user-secrets set "Providers:Cache:DatabaseProvider" "mssql"
+dotnet user-secrets set "Providers:Cache:ConnectionString" "Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=GoToBible;Integrated Security=True;"
 dotnet user-secrets set "Providers:Cache:SchemaName" "dbo"
 dotnet user-secrets set "Providers:Cache:TableName" "GoToBible"
-dotnet user-secrets set "Providers:Cache:ConnectionString" "Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=GoToBible;Integrated Security=True;"
 ```
