@@ -2,6 +2,8 @@
 
 Add Provider API keys:
 
+**Note: Any providers you do not configure will not return translations, and so be unavailable.**
+
 `dotnet user-secrets set "Providers:BibleApi:ApiKey" "your-key-here"`
 
 `dotnet user-secrets set "Providers:BibliaApi:ApiKey" "your-key-here"`
