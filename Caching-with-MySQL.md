@@ -2,7 +2,7 @@ The GoTo.Bible application supports caching of provider API calls using [Microso
 
 ## Table Structure
 ```sql
-CREATE TABLE IF NOT EXISTS `GotoBible` (
+CREATE TABLE IF NOT EXISTS `Cache` (
 	`Id` varchar(449) CHARACTER SET ascii COLLATE ascii_bin NOT NULL,
 	`AbsoluteExpiration` datetime(6) DEFAULT NULL,
 	`ExpiresAtTime` datetime(6) NOT NULL,
@@ -19,7 +19,7 @@ The following configuration can be using with MySQL or MariaDB, assuming you hav
 dotnet user-secrets set "Providers:Cache:DatabaseProvider" "mysql"
 dotnet user-secrets set "Providers:Cache:ConnectionString" "Server=localhost;Database=GoToBible;User=root;Password=;Allow User Variables=true;"
 dotnet user-secrets set "Providers:Cache:SchemaName" "GoToBible"
-dotnet user-secrets set "Providers:Cache:TableName" "GoToBible"
+dotnet user-secrets set "Providers:Cache:TableName" "Cache"
 ```
 
 ### Notes
