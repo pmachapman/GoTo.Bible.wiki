@@ -1,4 +1,10 @@
 Welcome to the GoTo.Bible wiki!
-* [Caching with MySQL](./Caching-with-MySQL)
+
+## Configuration Documentation
+* [Provider API Configuration](./Provider-Configuration)
+### Microsoft SQL Server Specific
 * [Caching with SQL Server](./Caching-with-SQL-Server)
-* [Development Web Server Configuration](./Development-Web-Server-Configuration)
+* [Recording Statistics with SQL Server](./Recording-Statistics-with-SQL-Server)
+### MySQL/MariaDB Specific
+* [Caching with MySQL](./Caching-with-MySQL)
+* [Recording Statistics with MySQL](./Recording-Statistics-with-MySQL)
