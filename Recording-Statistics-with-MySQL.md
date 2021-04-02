@@ -37,3 +37,4 @@ dotnet user-secrets set "Providers:Statistics:DatabaseProvider" "mysql"
 dotnet user-secrets set "Providers:Statistics:DatabaseVersion" "8.0.21"
 dotnet user-secrets set "Providers:Statistics:ConnectionString" "Server=localhost;Database=GoToBible;User=root;Password="
 ```
+**NOTE: This is currently broken in Pomelo.EntityFramework.Core 5.0.0-alpha.2, and will be fixed in [Pomelo.EntityFramework.Core 5.0.0-alpha-3](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql/pull/1249)**
