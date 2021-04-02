@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS `GotoBible` (
 );
 ```
 ## User Secret Configuration
-The following configuration can be using with SQL LocalDB, assuming you have already created a database called GoToBible:
+The following configuration can be using with MySQL or MariaDB, assuming you have already created a database called GoToBible:
 
 ```
 dotnet user-secrets set "Providers:Cache:DatabaseProvider" "mysql"
