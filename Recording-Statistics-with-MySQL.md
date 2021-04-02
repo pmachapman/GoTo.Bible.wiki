@@ -33,7 +33,7 @@ dotnet user-secrets set "Providers:Statistics:ConnectionString" "Server=localhos
 The following configuration can be using with MySQL if you are running a specific version of MySQL:
 
 ```
-dotnet user-secrets set "Providers:Statistics:DatabaseProvider" "mariadb"
+dotnet user-secrets set "Providers:Statistics:DatabaseProvider" "mysql"
 dotnet user-secrets set "Providers:Statistics:DatabaseVersion" "8.0.21"
 dotnet user-secrets set "Providers:Statistics:ConnectionString" "Server=localhost;Database=GoToBible;User=root;Password="
 ```
