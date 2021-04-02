@@ -2,7 +2,7 @@ The GoTo.Bible application supports caching of provider API calls using Microsof
 
 ## Table Structure
 ```sql
-CREATE TABLE [dbo].[GoToBible](
+CREATE TABLE [dbo].[Cache](
 	[Id] [nvarchar](449) NOT NULL,
 	[Value] [varbinary](max) NOT NULL,
 	[ExpiresAtTime] [datetimeoffset](7) NOT NULL,
@@ -19,5 +19,5 @@ The following configuration can be using with SQL LocalDB, assuming you have alr
 dotnet user-secrets set "Providers:Cache:DatabaseProvider" "mssql"
 dotnet user-secrets set "Providers:Cache:ConnectionString" "Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=GoToBible;Integrated Security=True;"
 dotnet user-secrets set "Providers:Cache:SchemaName" "dbo"
-dotnet user-secrets set "Providers:Cache:TableName" "GoToBible"
+dotnet user-secrets set "Providers:Cache:TableName" "Cache"
 ```
