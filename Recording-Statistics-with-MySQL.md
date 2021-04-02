@@ -2,7 +2,7 @@ The GoTo.Bible application supports recording of statistics using [Microsoft SQL
 
 ## Table Structure
 ```sql
-CREATE TABLE IF NOT EXISTS`statistics` (
+CREATE TABLE IF NOT EXISTS `Statistics` (
 	`Id` BIGINT NOT NULL AUTO_INCREMENT,
 	`IpAddress` VARCHAR(39) NULL,
 	`ForwardedFor` LONGTEXT NULL,
