@@ -4,6 +4,7 @@ To load translations from providers, you will need to set up the API key for use
 ```
 dotnet user-secrets set "Providers:BibleApi:ApiKey" "your-key-here"
 dotnet user-secrets set "Providers:BibliaApi:ApiKey" "your-key-here"
+dotnet user-secrets set "Providers:DigitalBiblePlatformApi:ApiKey" "your-key-here"
 dotnet user-secrets set "Providers:EsvBible:ApiKey" "your-key-here"
 dotnet user-secrets set "Providers:NltBible:ApiKey" "your-key-here"
 ```
