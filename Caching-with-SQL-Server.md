@@ -21,3 +21,18 @@ dotnet user-secrets set "Providers:Cache:ConnectionString" "Data Source=(localdb
 dotnet user-secrets set "Providers:Cache:SchemaName" "dbo"
 dotnet user-secrets set "Providers:Cache:TableName" "Cache"
 ```
+## Windows Application Settings Configuration
+If caching is being configured by the GoTo.Bible Windows app, the connection string is stored in the application configuration file (`%LOCALAPPDATA%\Conglomo\GoToBible.Windows_StrongName_iyzagyb45p0rit0gsgf0v3s4zgb3fcuo\1.0.0.0\user.config`), with the table name `GoToBible`:
+
+### Windows Application Cache Table Structure
+```sql
+CREATE TABLE [dbo].[GoToBible](
+	[Id] [nvarchar](449) NOT NULL,
+	[Value] [varbinary](max) NOT NULL,
+	[ExpiresAtTime] [datetimeoffset](7) NOT NULL,
+	[SlidingExpirationInSeconds] [bigint] NULL,
+	[AbsoluteExpiration] [datetimeoffset](7) NULL,
+	PRIMARY KEY CLUSTERED ([Id]) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+GO
+```
