@@ -21,5 +21,5 @@ The following configuration can be using with SQL LocalDB, assuming you have alr
 
 ```
 dotnet user-secrets set "Providers:Statistics:DatabaseProvider" "mssql"
-dotnet user-secrets set "Providers:Statistics:ConnectionString" "Data Source=(localdb)\\MSSQLLocalDB;Initial Catalog=GoToBible;Integrated Security=True;"
+dotnet user-secrets set "Providers:Statistics:ConnectionString" "Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=GoToBible;Integrated Security=True;"
 ```
