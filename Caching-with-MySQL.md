@@ -1,4 +1,4 @@
-The GoTo.Bible application supports caching of provider API calls using [Microsoft SQL Server](./Caching-with-SQL-Server), MySQL, or In-Memory Caching.
+The GoTo.Bible application supports caching of provider API calls using [Microsoft SQL Server](./Caching-with-SQL-Server), MariaDB, MySQL, or In-Memory Caching.
 
 ## Table Structure
 ```sql
@@ -13,10 +13,29 @@ CREATE TABLE IF NOT EXISTS `Cache` (
 );
 ```
 ## User Secret Configuration
-The following configuration can be using with MySQL or MariaDB, assuming you have already created a database called GoToBible:
+The following configuration can be using with MySQL, assuming you have already created a database called GoToBible:
 
 ```
 dotnet user-secrets set "Providers:Cache:DatabaseProvider" "mysql"
+dotnet user-secrets set "Providers:Cache:ConnectionString" "Server=localhost;Database=GoToBible;User=root;Password=;Allow User Variables=true;"
+dotnet user-secrets set "Providers:Cache:SchemaName" "GoToBible"
+dotnet user-secrets set "Providers:Cache:TableName" "Cache"
+```
+
+The following configuration can be using with MariaDB, assuming you have already created a database called GoToBible:
+
+```
+dotnet user-secrets set "Providers:Cache:DatabaseProvider" "mariadb"
+dotnet user-secrets set "Providers:Cache:ConnectionString" "Server=localhost;Database=GoToBible;User=root;Password=;Allow User Variables=true;"
+dotnet user-secrets set "Providers:Cache:SchemaName" "GoToBible"
+dotnet user-secrets set "Providers:Cache:TableName" "Cache"
+```
+
+The following configuration can be using with MySQL if you are running a specific version of MySQL:
+
+```
+dotnet user-secrets set "Providers:Cache:DatabaseProvider" "mysql"
+dotnet user-secrets set "Providers:Cache:DatabaseVersion" "8.0.31"
 dotnet user-secrets set "Providers:Cache:ConnectionString" "Server=localhost;Database=GoToBible;User=root;Password=;Allow User Variables=true;"
 dotnet user-secrets set "Providers:Cache:SchemaName" "GoToBible"
 dotnet user-secrets set "Providers:Cache:TableName" "Cache"
